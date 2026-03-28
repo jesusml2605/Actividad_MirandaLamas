@@ -1,0 +1,130 @@
+﻿@{
+
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Formulario moderno</title>
+        <style>
+                * {
+                    margin: 0;
+                    padding: 0;
+                    box-sizing: border-box;
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                }
+
+                h2 {
+                    background-color: blue;
+                }
+
+                body {
+                    height: 100vh;
+                    background: linear-gradient(135deg, #4facfe, #00f2fe);
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                }
+
+                .form-container {
+                    background: white;
+                    padding: 30px;
+                    padding-top: 120px;
+                    border-radius: 15px;
+                    width: 320px;
+                    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+                    animation: fadeIn 0.8s ease;
+                }
+
+                    .form-container h2 {
+                        text-align: center;
+                        margin-bottom: 20px;
+                        color: #333;
+                    }
+
+                .input-group {
+                    margin-bottom: 15px;
+                }
+
+                    .input-group label {
+                        display: block;
+                        font-size: 14px;
+                        margin-bottom: 5px;
+                        color: #555;
+                    }
+
+                    .input-group input {
+                        width: 100%;
+                        padding: 10px;
+                        border: 1px solid #ccc;
+                        border-radius: 8px;
+                        outline: none;
+                        transition: 0.3s;
+                    }
+
+                        .input-group input:focus {
+                            border-color: #4facfe;
+                            box-shadow: 0 0 5px rgba(79,172,254,0.5);
+                        }
+
+                .btn {
+                    width: 50%;
+                    padding: 12px;
+                    background: #F71B3C;
+                    border: none;
+                    border-radius: 8px;
+                    color: black;
+                    font-size: 16px;
+                    cursor: pointer;
+                    transition: 0.3s;
+                }
+
+                    .btn:hover {
+                        background: #00c6ff;
+                    }
+
+                .footer {
+                    text-align: center;
+                    margin-top: 15px;
+                    font-size: 13px;
+                    color: #777;
+                }
+
+                    .footer a {
+                        color: #4facfe;
+                        text-decoration: none;
+                    }
+
+        </style>
+    </head>
+    <body>
+
+        <div class="form-container">
+            <h2>Registro</h2>
+            <form>
+                <div class="input-group">
+                    <label>Nombre</label>
+                    <input type="text" placeholder="Tu nombre">
+                </div>
+
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="correo@email.com">
+                </div>
+
+                <div class="input-group">
+                    <label>Contraseña</label>
+                    <input type="password" placeholder="********">
+                </div>
+
+                <button class="btn">Registrarse</button>
+            </form>
+
+            <div class="footer">
+                ¿Ya tienes cuenta? <a href="#">Inicia sesión</a>
+            </div>
+        </div>
+
+    </body>
+</html>
+
+}
